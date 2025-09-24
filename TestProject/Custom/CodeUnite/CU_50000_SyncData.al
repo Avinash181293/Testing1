@@ -539,4 +539,11 @@ codeunit 50000 SyncData
         X := 2;
         exit(x);
     end;
+
+    local procedure MyProcedure_Test()
+    var
+        myInt: Integer;
+    begin
+        ///Testing Procedure
+    end;
 }
