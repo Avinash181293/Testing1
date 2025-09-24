@@ -7,6 +7,7 @@ codeunit 50000 SyncData
 
     var
         myInt: Integer;
+        codMat: codeunit math;
 
     procedure CustomerSync() /// From OnPrem
     var
@@ -545,5 +546,12 @@ codeunit 50000 SyncData
         myInt: Integer;
     begin
         ///Testing Procedure
+    end;
+
+    local procedure MyProcedure_Test1()
+    var
+        myInt: Integer;
+    begin
+        ///Testing Procedure1
     end;
 }
